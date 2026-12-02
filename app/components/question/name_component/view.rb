@@ -10,7 +10,7 @@ module Question
     private
 
       def needs_title?
-        question.answer_settings.present? && question.answer_settings.title_needed == "true"
+        question.answer_settings.present? && question.answer_settings.try(:title_needed) == "true"
       end
 
       def is_full_name?

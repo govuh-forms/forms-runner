@@ -122,4 +122,18 @@ RSpec.describe Question::NameComponent::View, type: :component do
       end
     end
   end
+
+  context "when source name settings omit title_needed" do
+    let(:question) do
+      record = build(:full_name_question, with_title: "false")
+      allow(record).to receive(:answer_settings).and_return(Struct.new(:input_type).new("full_name"))
+      record
+    end
+
+    it "renders one full name input, without inventing an honorific" do
+      expect(page).to have_css("input[type='text'][name='form[full_name]']")
+      expect(page).not_to have_css("input[type='text'][name='form[title]']")
+    end
+  end
+
 end

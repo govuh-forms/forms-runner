@@ -177,4 +177,14 @@ RSpec.describe Question::DateComponent::View, type: :component do
       end
     end
   end
+  context "when restored API date settings omit input_type" do
+    let(:answer_settings) { Object.new }
+
+    it "renders the original three native GOV.UK date inputs" do
+      expect(page).to have_css("input[type='text'][name='form[date(3i)]']")
+      expect(page).to have_css("input[type='text'][name='form[date(2i)]']")
+      expect(page).to have_css("input[type='text'][name='form[date(1i)]']")
+    end
+  end
+
 end

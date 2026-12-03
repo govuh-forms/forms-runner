@@ -228,9 +228,9 @@ RSpec.describe SubmissionConfirmationMailer, type: :mailer do
         expect(mail.html_part.body.to_s).to include("border-bottom: 4px solid #{brand.border_colour}")
       end
 
-      it "does not show the GOV.UK banner" do
-        expect(mail.html_part.body).not_to have_link(href: "https://www.gov.uk")
-        expect(mail.html_part.body.to_s).not_to include("govuk-logotype-tudor-crown.png")
+      it "does not show the GOV.UH banner" do
+        expect(mail.html_part.body).not_to have_link(href: "https://www.gov.uhrblx.com")
+        expect(mail.html_part.body.to_s).not_to include("uh-header-crown-20261014.png")
       end
 
       it "does not change the text part" do
@@ -253,14 +253,15 @@ RSpec.describe SubmissionConfirmationMailer, type: :mailer do
     context "when the form has a brand ID that is not configured" do
       let(:brand_id) { "midsomer" }
 
-      it "shows the GOV.UK banner in the html part" do
-        expect(mail.html_part.body).to have_link("GOV.UK", href: "https://www.gov.uk")
+      it "shows the GOV.UH banner in the html part" do
+        expect(mail.html_part.body).to have_link("GOV.UH", href: "https://www.gov.uhrblx.com")
+        expect(mail.html_part.body.to_s).to include("uh-header-crown-20261014.png")
       end
     end
 
     context "when the form has no brand ID" do
-      it "shows the GOV.UK banner in the html part" do
-        expect(mail.html_part.body).to have_link("GOV.UK", href: "https://www.gov.uk")
+      it "shows the GOV.UH banner in the html part" do
+        expect(mail.html_part.body).to have_link("GOV.UH", href: "https://www.gov.uhrblx.com")
       end
     end
   end

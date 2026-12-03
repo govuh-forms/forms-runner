@@ -1,6 +1,6 @@
 require "rails_helper"
 
-RSpec.describe "Interior Office native Garage S3 submission delivery" do
+RSpec.describe S3SubmissionService, "Interior Office native Garage S3 submission delivery" do
   let(:client) { Aws::S3::Client.new(stub_responses: true) }
   let(:form_id) { 3 }
   let(:formats) { %w[json] }
@@ -34,7 +34,7 @@ RSpec.describe "Interior Office native Garage S3 submission delivery" do
     allow(CloudWatchService).to receive(:record_submission_delivery_latency_metric)
   end
 
-  it "sends a GOV.UK native JSON submission to the dedicated Garage bucket without AWS account-owner headers or STS" do
+  it "sends a GOV.UH native JSON submission to the dedicated Garage bucket without AWS account-owner headers or STS" do
     expect(Aws::AssumeRoleCredentials).not_to receive(:new)
     expect(client).to receive(:put_object).with(
       hash_including(

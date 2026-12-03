@@ -52,7 +52,9 @@ date: format_date(@submission.submission_time)) %>
 
 <%= normalize_and_convert_whitespace_to_markdown(form.support_details.phone) %>
 
+<% if form.support_details.call_charges_url.present? %>
 [<%= I18n.t('support_details.call_charges') %>](<%= form.support_details.call_charges_url %>)
+<% end %>
 <% end %>
 
 <% if form.support_details.email.present? %>

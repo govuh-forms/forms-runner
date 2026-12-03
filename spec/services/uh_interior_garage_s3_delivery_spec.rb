@@ -50,10 +50,13 @@ RSpec.describe S3SubmissionService, "Interior Office native Garage S3 submission
   end
 
   context "safeguards" do
-    it "rejects an unapproved form ID even when the bucket name is copied" do
-      allow(form_document).to receive(:form_id).and_return(5)
-      expect { described_class.new(submission:, delivery:).submit }
-        .to raise_error(/Interior Garage delivery is not enabled/)
+    context "when a form copies the Garage bucket name without approval" do
+      let(:form_id) { 5 }
+
+      it "rejects an unapproved form ID" do
+        expect { described_class.new(submission:, delivery:).submit }
+          .to raise_error(/Interior Garage delivery is not enabled/)
+      end
     end
 
     it "rejects formats other than the original JSON submission contract" do

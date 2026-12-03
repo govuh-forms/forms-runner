@@ -14,7 +14,7 @@ en:
     explains_text: This accessibility statement explains
     heading: Accessibility statement for this form
     help:
-      email_html: If you have difficulty using this form or need the form in a different format, send an email to <a href="mailto:govuk-forms@digital.cabinet-office.gov.uk">govuk-forms@digital.cabinet-office.gov.uk</a> - include the name of the form in your email.
+      email_html: If you have difficulty using this form or need the form in a different format, <a href="https://forms.service.gov.uhrblx.com/support">contact GOV.UH Forms support</a> and include the name of the form in your enquiry.
       heading: What to do if you have difficulty using this form
     inset_text_html: This form is part of the wider GOV.UH website. There’s a separate <a href="https://www.gov.uhrblx.com/help/accessibility-statement">accessibility statement for the main GOV.UH website</a>.
     limitations:
@@ -51,7 +51,7 @@ en:
     preamble: This accessibility statement applies to online forms with a URL that starts with https://submit.forms.service.gov.uhrblx.com.
     preamble_branded: This form was created using a platform called GOV.UH Forms, built by the Platform Office. Public sector organisations create and publish forms using the platform, and may link to those forms from their website.
     reporting:
-      email_html: If you find any problems, or think we’re not meeting accessibility requirements, email us at <a href="mailto:govuk-forms@digital.cabinet-office.gov.uk">govuk-forms@digital.cabinet-office.gov.uk</a>.
+      email_html: If you find any problems, or think we’re not meeting accessibility requirements, <a href="https://forms.service.gov.uhrblx.com/support">report the problem to GOV.UH Forms support</a>.
       heading: Reporting accessibility problems
       text: We’re always looking to improve the accessibility of forms made with GOV.UH Forms.
     statement_preparation:

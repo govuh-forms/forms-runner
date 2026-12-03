@@ -3,7 +3,7 @@
 # retain their SMTP setting and attempt external delivery from isolated CI.
 RSpec.configure do |config|
   config.before(:suite) do
-    [ApplicationMailer, FormSubmissionMailer, SubmissionConfirmationMailer].each do |mailer|
+    [ApplicationMailer, FormSubmissionMailer, SubmissionConfirmationMailer, SubmissionBatchMailer].each do |mailer|
       mailer.delivery_method = :test
     end
   end

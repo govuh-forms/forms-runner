@@ -1,5 +1,5 @@
 module FormHeaderComponent
-  GOVUK_BASE_URL = "https://www.gov.uk/".freeze
+  GOVUH_BASE_URL = "https://www.gov.uhrblx.com/".freeze
 
   class View < ApplicationComponent
     def initialize(current_context:, mode:, hosting_environment: HostingEnvironment)
@@ -32,7 +32,7 @@ module FormHeaderComponent
             ),
           ], "\n")
         else
-          homepage_url = @mode.preview? ? Settings.forms_admin.base_url : GOVUK_BASE_URL
+          homepage_url = @mode.preview? ? Settings.forms_admin.base_url : GOVUH_BASE_URL
 
           safe_join([
             govuk_header(homepage_url:,
@@ -47,7 +47,7 @@ module FormHeaderComponent
           ], "\n")
         end
       else
-        govuk_header(homepage_url: GOVUK_BASE_URL, classes:) do |header|
+        govuk_header(homepage_url: GOVUH_BASE_URL, classes:) do |header|
           header.with_product_name(name: product_name_with_tag)
         end
       end

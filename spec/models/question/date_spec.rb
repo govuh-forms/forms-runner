@@ -352,4 +352,17 @@ private
     question.date_month = month
     question.date_year = year
   end
+  context "when restored API date settings omit input_type" do
+    let(:options) { { is_optional: false, question_text: "Your date of birth", answer_settings: Object.new } }
+
+    it "does not raise when inspecting the date kind" do
+      expect(question.date_of_birth?).to be false
+    end
+
+    it "continues to validate a complete date" do
+      question.assign_attributes("date(3i)" => "12", "date(2i)" => "5", "date(1i)" => "2001")
+      expect(question).to be_valid
+    end
+  end
+
 end

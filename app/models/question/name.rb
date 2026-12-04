@@ -11,7 +11,7 @@ module Question
     validate :first_middle_and_last_name_valid?, unless: :is_full_name?
 
     def needs_title?
-      answer_settings.present? && answer_settings&.title_needed == "true"
+      answer_settings.present? && answer_settings.try(:title_needed) == "true"
     end
 
     def is_full_name?

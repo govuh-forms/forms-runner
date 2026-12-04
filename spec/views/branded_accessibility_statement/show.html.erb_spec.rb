@@ -11,7 +11,7 @@ describe "forms/branded_accessibility_statement/show.html.erb" do
   end
 
   it "has the correct title" do
-    expect(view.content_for(:title)).to eq "Accessibility statement – GOV.UK Forms"
+    expect(view.content_for(:title)).to eq "Accessibility statement – GOV.UH Forms"
   end
 
   it "has the correct heading" do

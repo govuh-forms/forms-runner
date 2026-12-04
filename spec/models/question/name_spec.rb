@@ -600,4 +600,14 @@ RSpec.describe Question::Name, type: :model do
       end
     end
   end
+
+  context "when imported name settings omit title_needed" do
+    let(:answer_settings) { Struct.new(:input_type).new("full_name") }
+
+    it "treats the absent title setting as no title without raising" do
+      expect(question.needs_title?).to be(false)
+      expect(question.is_full_name?).to be(true)
+    end
+  end
+
 end

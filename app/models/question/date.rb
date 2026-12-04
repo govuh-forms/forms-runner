@@ -43,7 +43,7 @@ module Question
     end
 
     def date_of_birth?
-      answer_settings != {} && answer_settings&.input_type == "date_of_birth"
+      answer_settings != {} && answer_settings.try(:input_type) == "date_of_birth"
     end
 
   private

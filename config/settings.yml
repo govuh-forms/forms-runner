@@ -9,6 +9,8 @@ forms_admin:
 forms_runner:
   # Public URL of this app, used to build absolute links in emails
   base_url: http://localhost:3000
+  # Link only when there is an authoritative, published service guidance page.
+  call_charges_url:
 
 forms_api:
   # URL to form-admin API endpoints

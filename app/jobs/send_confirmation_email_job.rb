@@ -14,6 +14,11 @@ class SendConfirmationEmailJob < ApplicationJob
         submission:, confirmation_email_address:, include_copy_of_answers:,
       )
 
+      # Use the confirmation-specific SES configuration set when sending via SES.
+      if mail.message.delivery_method.is_a?(AwsSesDeliveryMethod)
+        mail.message.delivery_method(AwsSesDeliveryMethod, configuration_set_name: Settings.aws.ses_confirmation_email_configuration_set_name)
+      end
+
       mail.deliver_now
       CurrentJobLoggingAttributes.confirmation_email_id = mail.message_id
     end

@@ -18,7 +18,7 @@ RSpec.describe ApplicationHelper, type: :helper do
       end
 
       it "returns the title with the GOV.UK suffix" do
-        expect(view.content_for(:title)).to eq("Test – GOV.UK Forms")
+        expect(view.content_for(:title)).to eq("Test – GOV.UH Forms")
       end
     end
   end

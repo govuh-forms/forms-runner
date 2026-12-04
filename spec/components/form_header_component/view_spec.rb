@@ -12,10 +12,10 @@ RSpec.describe FormHeaderComponent::View, type: :component do
     expect(page).to have_text("test_form_name")
   end
 
-  it "links to the GOV.UK homepage" do
+  it "links to the GOV.UH homepage" do
     render_inline(described_class.new(current_context:, mode:))
 
-    expect(page.find("a.govuk-header__homepage-link")[:href]).to eq "https://www.gov.uk/"
+    expect(page.find("a.govuk-header__homepage-link")[:href]).to eq "https://www.gov.uhrblx.com/"
   end
 
   it "links to the form start page" do

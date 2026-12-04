@@ -1,6 +1,6 @@
 require "rails_helper"
 
-RSpec.describe "Interior Office native Garage S3 submission delivery" do
+RSpec.describe S3SubmissionService, "Interior Office native Garage S3 submission delivery" do
   let(:client) { Aws::S3::Client.new(stub_responses: true) }
   let(:form_id) { 3 }
   let(:formats) { %w[json] }
@@ -34,7 +34,7 @@ RSpec.describe "Interior Office native Garage S3 submission delivery" do
     allow(CloudWatchService).to receive(:record_submission_delivery_latency_metric)
   end
 
-  it "sends a GOV.UK native JSON submission to the dedicated Garage bucket without AWS account-owner headers or STS" do
+  it "sends a GOV.UH native JSON submission to the dedicated Garage bucket without AWS account-owner headers or STS" do
     expect(Aws::AssumeRoleCredentials).not_to receive(:new)
     expect(client).to receive(:put_object).with(
       hash_including(
@@ -50,10 +50,13 @@ RSpec.describe "Interior Office native Garage S3 submission delivery" do
   end
 
   context "safeguards" do
-    it "rejects an unapproved form ID even when the bucket name is copied" do
-      allow(form_document).to receive(:form_id).and_return(5)
-      expect { described_class.new(submission:, delivery:).submit }
-        .to raise_error(/Interior Garage delivery is not enabled/)
+    context "when a form copies the Garage bucket name without approval" do
+      let(:form_id) { 5 }
+
+      it "rejects an unapproved form ID" do
+        expect { described_class.new(submission:, delivery:).submit }
+          .to raise_error(/Interior Garage delivery is not enabled/)
+      end
     end
 
     it "rejects formats other than the original JSON submission contract" do

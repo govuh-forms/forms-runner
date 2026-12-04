@@ -23,8 +23,8 @@ describe SubmissionBatchMailer, type: :mailer do
       expect(part.body).to have_title(mail.subject)
     end
 
-    it "has a link to GOV.UK" do
-      expect(part.body).to have_link("GOV.UK", href: "https://www.gov.uk")
+    it "has a link to GOV.UH" do
+      expect(part.body).to have_link("GOV.UH", href: "https://www.gov.uhrblx.com")
     end
 
     it "includes the form name" do

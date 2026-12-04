@@ -692,9 +692,8 @@ private
 
   def contact_support_details_format
     phone_number = "0203 222 2222"
-    call_charges = "Find out about call charges: https://www.gov.uk/call-charges"
     email = "#{form_data.support_email}: mailto:#{form_data.support_email}"
     online = "Get help: https://example.gov.uk/help"
-    [phone_number, call_charges, email, online].compact_blank.join("\n\n")
+    [phone_number, email, online].compact_blank.join("\n\n")
   end
 end

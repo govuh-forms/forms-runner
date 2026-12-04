@@ -32,8 +32,8 @@ describe FormSubmissionMailer, type: :mailer do
   context "when the form has custom branding" do
     let(:form_document) { build(:form_document, :with_brand_id, brand_id: "weatherfield", name: form_name, submission_email: submission_email_address, payment_url:) }
 
-    it "still shows the GOV.UK banner" do
-      expect(mail.html_part.body).to have_link("GOV.UK", href: "https://www.gov.uk")
+    it "still shows the GOV.UH banner" do
+      expect(mail.html_part.body).to have_link("GOV.UH", href: "https://www.gov.uhrblx.com")
       expect(mail.html_part.body).not_to have_link(href: brand.organisation_url)
     end
   end
@@ -55,8 +55,8 @@ describe FormSubmissionMailer, type: :mailer do
           expect(part.body).to have_title(mail.subject)
         end
 
-        it "has a link to GOV.UK" do
-          expect(part.body).to have_link("GOV.UK", href: "https://www.gov.uk")
+        it "has a link to GOV.UH" do
+          expect(part.body).to have_link("GOV.UH", href: "https://www.gov.uhrblx.com")
         end
 
         it "includes the answers" do

@@ -85,8 +85,36 @@
   background-repeat: no-repeat;
 }
 .govuk-footer__copyright-logo {
-  background-image: url("/uh-brand/uh-government-coat-of-arms-footer-20261016.webp");
-  background-position: center top;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 205px;
+  max-width: 205px;
+  padding-top: 0;
+  background-image: none;
+  text-align: center;
+  text-decoration: underline;
+}
+.govuk-footer__copyright-logo:link,
+.govuk-footer__copyright-logo:visited,
+.govuk-footer__copyright-logo:active {
+  color: #1d70b8;
+}
+.govuk-footer__copyright-logo::before {
+  content: "";
+  display: block;
+  width: 125px;
+  height: 112px !important;
+  padding-top: 0 !important;
+  background-image: url("/uh-brand/uh-government-coat-of-arms-footer-20261016.webp") !important;
+  background-color: transparent !important;
+  background-position: center !important;
   background-repeat: no-repeat;
-  background-size: 125px 112px;
+  background-size: contain !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+.govuk-footer__copyright-logo:focus {
+  color: #0b0c0c;
 }

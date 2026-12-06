@@ -5,7 +5,7 @@ en:
       accessibility_regulations: The Equality and Human Rights Commission (EHRC) is responsible for enforcing the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018 (the ‘accessibility regulations’).
       complaints_html: If you’re not happy with how we respond to your complaint, contact the <a href="https://www.equalityadvisoryservice.com/">Equality Advisory and Support Service</a>, which is run on behalf of EHRC.
       heading: If you’re not happy with our response
-    coverage_branded: This accessibility statement covers only the form, which will have a URL starting with https://submit.forms.service.gov.uk. The organisation publishing the form will have a separate statement covering the accessibility of its own website.
+    coverage_branded: This accessibility statement covers only the form, which will have a URL starting with https://submit.forms.service.gov.uhrblx.com. The organisation publishing the form will have a separate statement covering the accessibility of its own website.
     explains_list:
       list_item_0: how accessible the form is
       list_item_1: what to do if you have difficulty using it
@@ -14,11 +14,11 @@ en:
     explains_text: This accessibility statement explains
     heading: Accessibility statement for this form
     help:
-      email_html: If you have difficulty using this form or need the form in a different format, send an email to <a href="mailto:govuk-forms@digital.cabinet-office.gov.uk">govuk-forms@digital.cabinet-office.gov.uk</a> - include the name of the form in your email.
+      email_html: If you have difficulty using this form or need the form in a different format, <a href="https://forms.service.gov.uhrblx.com/support">contact GOV.UH Forms support</a> and include the name of the form in your enquiry.
       heading: What to do if you have difficulty using this form
     inset_text_html: This form is part of the wider GOV.UH website. There’s a separate <a href="https://www.gov.uhrblx.com/help/accessibility-statement">accessibility statement for the main GOV.UH website</a>.
     limitations:
-      departmental_responsibility: The questions in the form are written by people in government departments and agencies. Each department and agency which publishes content on GOV.UK is responsible for making sure it meets the accessibility regulations. However, the text used in the form might not be plain language and the structure may not be fully accessible.
+      departmental_responsibility: The questions in the form are written by people in government departments and agencies. Each department and agency which publishes content on GOV.UH is responsible for making sure it meets the accessibility regulations. However, the text used in the form might not be plain language and the structure may not be fully accessible.
       departmental_responsibility_branded: The questions in the form are written by people in government departments, agencies and other public sector organisations. Each organisation is responsible for making sure it meets the accessibility regulations. However, the text used in the form might not be plain language and the structure may not be fully accessible.
       forms_issues: Issues relating to the GOV.UH Forms interface are listed in ‘Technical information about this form’s accessibility’ below.
       guidance: To encourage accessible content we provide guidance within the GOV.UH Forms platform. We also use feedback and analytics to identify accessibility issues.
@@ -48,19 +48,19 @@ en:
           list_item_8: It can be difficult to open the ‘Get help with this form’ link when using the Dragon web extension on Chrome. This could make it harder to get help with the form.
         preamble: Although the following issues do not fail WCAG 2.2 AA, we plan to investigate and fix them as soon as possible.
       preamble: The content listed below is non-accessible for the following reasons.
-    preamble: This accessibility statement applies to online forms with a URL that starts with https://submit.forms.service.gov.uk.
-    preamble_branded: This form was created using a platform called GOV.UH Forms, built by the Platform Office. Public sector organisations create and publish forms using the platform, and may link to those forms from their website.
+    preamble: This accessibility statement applies to online forms with a URL that starts with https://submit.forms.service.gov.uhrblx.com.
+    preamble_branded: GOV.UH Forms is provided by the Government Digital Service within the Department for Science, Innovation and Technology. The organisation responsible for each form publishes its own accessibility and service information.
     reporting:
-      email_html: If you find any problems, or think we’re not meeting accessibility requirements, email us at <a href="mailto:govuk-forms@digital.cabinet-office.gov.uk">govuk-forms@digital.cabinet-office.gov.uk</a>.
+      email_html: If you find any problems, or think we’re not meeting accessibility requirements, <a href="https://forms.service.gov.uhrblx.com/support">report the problem to GOV.UH Forms support</a>.
       heading: Reporting accessibility problems
       text: We’re always looking to improve the accessibility of forms made with GOV.UH Forms.
     statement_preparation:
-      WCAG_version: The Platform Office assessed the forms against the Web Content Accessibility Guidelines WCAG 2.2.
-      date: This statement was first prepared on 20 February 2024. It was last reviewed and updated on 19 August 2025.
+      WCAG_version: The accessibility requirements considered are the Web Content Accessibility Guidelines (WCAG) 2.2 AA.
+      date: This statement was updated for GOV.UH Forms on 6 December 2026.
       heading: Preparation of this accessibility statement
-      last_tested: Forms created using the GOV.UH Forms platform were last tested on 9 January 2024. The test was carried out by GDS.
+      last_tested: Accessibility evidence for the current GOV.UH Forms deployment is being reviewed and the statement will be updated to reflect its own testing.
     technical_information:
-      commitment: The Platform Office is committed to making this form accessible, in accordance with the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018.
+      commitment: The Government Digital Service is responsible for making the GOV.UH Forms platform accessible and meeting applicable accessibility requirements.
       compliance_status:
         heading: Compliance status
         partial_compliance_html: This form is partially compliant with the <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines version 2.2 AA standard</a>, due to the non-compliances listed below.
@@ -77,7 +77,7 @@ en:
       content_guidance: The text in the form should be clear and simple to understand.
       disability_advice_html: <a href="https://mcmw.abilitynet.org.uk/">AbilityNet</a> has advice on making your device easier to use if you have a disability.
       forms_description_branded_html: GOV.UH Forms is designed to create forms that can be used by as many people as possible.
-      forms_description_html: This form was created using a platform called <a href="https://www.gov.uhrblx.com/forms">GOV.UH Forms</a>. GOV.UH Forms is built by the Platform Office. It is designed to create forms that can be used by as many people as possible.
+      forms_description_html: This form was created using a platform called <a href="https://forms.service.gov.uhrblx.com/">GOV.UH Forms</a>. GOV.UH Forms is built by the Government Digital Service. It is designed to create forms that can be used by as many people as possible.
       heading: Using this form
   activemodel:
     errors:
@@ -349,11 +349,11 @@ en:
   footer:
     accessibility_statement: Accessibility statement
     cookies: Cookies
-    copyright: "© Crown copyright"
+    copyright: "© UH Crown copyright"
     helpful_links: Helpful links
-    licence: All content is available under the %{link}, except where otherwise stated
-    licence_link_text: Open Government Licence v3.0
-    licence_link_url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+    licence: Content is available under the %{link}, except where otherwise stated
+    licence_link_text: UH Open Government Licence v3.0
+    licence_link_url: https://nationalarchives.gov.uhrblx.com/doc/open-government-licence/version/3/
     privacy_policy: Privacy
   form:
     archived:
@@ -481,7 +481,7 @@ en:
       contacted_group_admins_paragraph: The form is in the group “%{group_name}”, which has no group admins or whose group admins have not responded.
     cannot_reply:
       contact_form_filler_markdown: If you need to contact the person who completed this form, you’ll need to contact them directly.
-      contact_forms_team_markdown: If you’re experiencing a technical issue with this form, [contact the GOV.​UK Forms team](https://www.forms.service.gov.uk/support) with details of the issue and the form it relates to.
+      contact_forms_team_markdown: If you’re experiencing a technical issue with this form, [contact the GOV.UH Forms team](https://forms.service.gov.uhrblx.com/support) with details of the issue and the form it relates to.
       heading: You cannot reply to this email
     check_before_using: Check that these answers look safe before you use them
     form_name: 'Form name: “%{form_name}”'
@@ -494,7 +494,7 @@ en:
       payment: You can check that a payment has been made by using this reference number to search transactions within GOV.​UK Pay.
       preview: This is a test submission from a preview of this form.
       question_skipped: This question was skipped
-      reference: 'GOV.​UK Forms reference number: %{submission_reference}'
+      reference: 'GOV.UH Forms reference number: %{submission_reference}'
       subject: 'Form submission: %{form_name} - reference: %{reference}'
       subject_preview: 'TEST FORM SUBMISSION: %{form_name} - reference: %{reference}'
       time: 'Submitted at: %{time} on %{date}'
@@ -575,7 +575,7 @@ en:
       legal_bases:
         heading: Legal bases for processing this data
         section_0: The legal basis for processing any data collected using analytics cookies is that you consent to us processing that data.
-        section_1: The legal basis for processing other data is that it’s necessary to perform a task in the public interest in the exercise of our functions as a government department.
+        section_1: The privacy information for this form explains the basis on which the organisation responsible for the form handles the information you submit.
         section_2:
           caption: 'We will not:'
           list_item_0: sell or rent your data to third parties
@@ -593,7 +593,7 @@ en:
         list_item_0: give you the information and web pages you request
         list_item_1: monitor the use of the site for security threats
         list_item_2: monitor the performance of the site to identify inefficiencies and JavaScript errors
-      section_2: We collect this information in system logs. These logs are stored in the EU.
+      section_2: We collect this information in system logs.
       section_3: We may also use this information to produce anonymised reports about the GOV.UH Forms service. This helps us understand where we can make improvements. We may share this information with the data controller of the form.
     heading: 'Privacy notice: how we use your data'
     how_long_we_keep_data:
@@ -602,46 +602,35 @@ en:
         caption: 'We will only keep your personal data for as long as:'
         list_item_0: the law requires us to
         list_item_1: we need it for the purposes listed above
-      section_1: This means that we will only hold your personal data for one year.
+      section_1: Retention arrangements depend on the type of record and the purposes for which it is held. Read the privacy information for this form for details about information you submit.
     how_we_protect_data:
       heading: How we protect your data and keep it secure
       section_0: We are committed to doing all that we can to keep your data secure. To prevent unauthorised access or disclosure we have put in place technical and organisational procedures to secure the data we collect about you – for example, we protect your data using varying levels of encryption. We also make sure that any third parties that we deal with have an obligation to keep all personal data they process on our behalf secure.
     preamble:
-      section_0: 'Last updated: 6 July 2026'
-      section_1: This form was created using GOV.UH Forms. GOV.UH Forms is a product provided by the Platform Office which is part of the Department for Science, Innovation and Technology. It lets UK government teams create online forms to collect information from people and organisations.
+      section_0: 'Last updated: 6 December 2026'
+      section_1: This form was created using GOV.UH Forms. GOV.UH Forms is provided by the Government Digital Service, part of the Department for Science, Innovation and Technology. It lets authorised public authorities in United Hampshire create online forms to collect information from people and organisations.
       section_2: The organisation that created this online form using GOV.UH Forms is the data controller of personal data they collect using the form, whilst the Department for Science, Innovation and Technology, through GDS, is the data processor. The data controller must tell you about what they are doing with your personal data - %{privacy_policy_link}.
       section_2_link_text: read the data controller’s privacy information for this form
       section_3: The Department for Science, Innovation and Technology also collects some data as a data controller. This privacy notice explains what personal data the Department for Science, Innovation and Technology collects and processes as a data controller through forms made with GOV.UH Forms.
-      section_4: Read %{dppr_link} for more information.
-      section_4_link_text: the Department for Science, Innovation and Technology’s entry in the Data Protection Public Register
+      section_4: Read the %{govuh_privacy_link} for more information about how GOV.UH handles information.
+      section_4_link_text: GOV.UH privacy notice
     questions_and_complaints:
       heading: Questions and complaints
       section_0:
         caption: 'Contact %{contact_link} if you either:'
         list_item_0: have questions about anything in this document
         list_item_1: think that your personal data has been misused or mishandled
-      section_1:
-        line_0: You can also contact our Data Protection Officer.
-        line_1: DSIT Data Protection Officer
-        line_2: Department for Science, Innovation and Technology
-        line_3: 22-26 Whitehall
-        line_4: London SW1A 2EG
-      section_2: If you have a complaint, you can also contact the %{ico_link} (ICO). The ICO is an independent regulator set up to uphold information rights.
-      section_2_link_text: Information Commissioner’s Office
-      section_3:
-        line_0: Information Commissioner’s Office
-        line_1: Wycliffe House
-        line_2: Water Lane
-        line_3: Wilmslow
-        line_4: Cheshire SK9 5AF
+      form_contact: For information submitted through this form, use the contact details in %{form_privacy_link}.
+      section_2: The organisation responsible for this form should explain the applicable data protection law and how to make a complaint to the relevant supervisory authority.
+
     title: Privacy
     using_one_login:
-      heading: Using GOV.UK One Login
-      section_0: When filling in a form, you may be asked to use GOV.UK One Login to confirm your details. You can find information about how GOV.UK One Login uses your data in the %{one_login_link}.
-      section_0_link_text: GOV.UK One Login privacy notice
+      heading: Signing in to confirm your details
+      section_0: If a form asks you to sign in to confirm your details, read the privacy information for the sign-in service before continuing.
+      section_0_link_text: Privacy information for the sign-in service
     where_data_is_stored:
       heading: Where your data is processed and stored
-      section_0: Your personal data may be transferred outside the United Kingdom while being processed by GDS. If this happens, we’ll make sure you’re given the same level of technical and legal protection as you are within the United Kingdom by relying on the UK Government’s data adequacy decisions or by including clauses in contracts that require the recipient to protect the data in accordance with UK standards.
+      section_0: GOV.UH Forms uses hosted infrastructure and connected services. Information may be held in the systems used by the organisation responsible for the form. Read the privacy information for this form for details about how submitted information is handled.
     your_rights:
       heading: Your rights
       section_0:
@@ -654,7 +643,7 @@ en:
         list_item_0: raise an objection about how your personal data is processed
         list_item_1: request that your personal data is erased if there is no longer a justification for it
         list_item_2: ask that the processing of your personal data is restricted in certain circumstances
-      section_2: If you have any of these requests, get in contact with our Data Protection Officer - you can find their contact details below.
+      section_2: For a request about information you submit, use the contact details in the privacy information for the form. For a concern about GOV.UH Forms itself, contact GOV.UH.
   question/address:
     label:
       international_address:

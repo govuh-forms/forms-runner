@@ -42,7 +42,13 @@ COPY --chown=ruby:ruby . .
 
 # you can't run rails commands like assets:precompile without a secret key set
 # even though the command doesn't use the value itself
-RUN SECRET_KEY_BASE=dummyvalue rails vite:build_all
+# The asset compilation boots Rails. Supply build-only placeholder keys:
+# live encryption keys are provided separately at runtime and are never baked in.
+RUN SECRET_KEY_BASE=dummyvalue \
+    ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY=build_only_primary_0123456789abcdef0123456789abcdef \
+    ACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY=build_only_determ_0123456789abcdef0123456789abcdef \
+    ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT=build_only_salt_0123456789abcdef0123456789abcdef \
+    rails vite:build_all
 
 # Remove devDependencies once assets have been built
 RUN npm ci --ignore-scripts --omit=dev

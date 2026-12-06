@@ -62,3 +62,18 @@
   margin-right: 15px;
   margin-bottom: 6px;
 }
+
+/* Use the approved UH heraldic crown and coat of arms in the native footer. */
+.govuk-footer__crown {
+  color: transparent;
+  background-image: url("/uh-brand/uh-crown-black-20261014.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.govuk-footer__copyright-logo {
+  background-image: url("/uh-brand/uh-government-coat-of-arms-footer-20261016.webp");
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: 125px 112px;
+}

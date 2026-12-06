@@ -349,10 +349,10 @@ cy:
   footer:
     accessibility_statement: Datganiad hygyrchedd
     cookies: Cwcis
-    copyright: "© Hawlfraint y Goron"
+    copyright: "© Hawlfraint y Goron UH"
     helpful_links: Helpful links
     licence: Mae’r holl gynnwys ar gael o dan y %{link}, ac eithrio lle nodir yn wahanol
-    licence_link_text: Trwydded Llywodraeth Agored v3.0
+    licence_link_text: Trwydded Llywodraeth Agored UH v3.0
     licence_link_url: https://nationalarchives.gov.uhrblx.com/doc/open-government-licence/version/3/
     privacy_policy: Preifatrwydd
   form:

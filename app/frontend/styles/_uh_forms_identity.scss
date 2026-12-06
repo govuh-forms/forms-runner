@@ -35,6 +35,19 @@
 
 .govuk-template__body > .govuk-width-container {
   flex: 1 0 auto;
+  width: calc(100% - 30px);
+}
+
+/* Preserve GOV.UK's responsive container margins within the flex page. */
+@media (min-width: 40.0625em) {
+  .govuk-template__body > .govuk-width-container {
+    width: calc(100% - 60px);
+  }
+}
+@media (min-width: 1020px) {
+  .govuk-template__body > .govuk-width-container {
+    width: 100%;
+  }
 }
 
 .govuk-template__body > footer {

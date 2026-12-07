@@ -2,8 +2,8 @@
 en:
   accessibility_statement:
     complaints:
-      accessibility_regulations: The Equality and Human Rights Commission (EHRC) is responsible for enforcing the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018 (the ‘accessibility regulations’).
-      complaints_html: If you’re not happy with how we respond to your complaint, contact the <a href="https://www.equalityadvisoryservice.com/">Equality Advisory and Support Service</a>, which is run on behalf of EHRC.
+      accessibility_regulations: GOV.UH Forms is assessed against the Web Content Accessibility Guidelines (WCAG) 2.2 AA. Each organisation is responsible for the accessibility of the forms and services it publishes.
+      complaints_html: If you are dissatisfied with the response, contact the organisation responsible for the form. For a problem with the shared Forms service, <a href="https://forms.service.gov.uhrblx.com/support">contact GOV.UH Forms support</a>.
       heading: If you’re not happy with our response
     coverage_branded: This accessibility statement covers only the form, which will have a URL starting with https://submit.forms.service.gov.uhrblx.com. The organisation publishing the form will have a separate statement covering the accessibility of its own website.
     explains_list:
